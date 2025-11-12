@@ -8,7 +8,7 @@ export default function Header() {
   return (
     <>
       {useIsMobile() ? (
-        <div className="border-b">
+        <div className="border-b bg-white/30 backdrop:blur-sm">
           <div className="lg:max-w-[1150px] md:max-w-[600px] mx-auto lg:p-0 px-6">
             <div className="flex items-center justify-between py-4">
               <h1 className="font-bold text-2xl">{`<Feva />`}</h1>

@@ -240,6 +240,17 @@ export default function Home() {
             soluções de alta qualidade e contribuir para o sucesso dos projetos
             em que estou envolvido.
           </p>
+          <p>
+            Tenho experiência em desenvolvimento frontend, criando interfaces
+            modernas e performáticas com React, Next.js, Vue e Nuxt, sempre com
+            foco em performance e acessibilidade. No backend, desenvolvo APIs
+            robustas com PHP e Laravel, com escalabilidade e organização do
+            código. Também valorizo a qualidade e automação, utilizando testes
+            unitários com Jest ou Cypress, além de pipelines de CI/CD no GitHub
+            Actions para manter a eficiência e a confiabilidade das entregas.
+            Além disso, possuo prática em metodologias ágeis como Scrum e
+            Kanban.
+          </p>
         </div>
         <div className="technologies space-y-6">
           <h2 className="text-4xl font-bold" id="technologies">

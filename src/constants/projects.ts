@@ -39,4 +39,20 @@ export const Projects: Project[] = [
       "html",
     ],
   },
+  {
+    title: "MediSys",
+    description:
+      "Aplicação desenvolvida durante o bootcamp da fullstack club, aplicação para  ",
+    image: "/projects/calcular-nota.png",
+    link: "https://calcularnota.com.br/",
+    technologies: [
+      "react",
+      "nextjs",
+      "node",
+      "tailwind",
+      "typescript",
+      "javascript",
+      "html",
+    ],
+  },
 ];
