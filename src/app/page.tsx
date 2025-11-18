@@ -12,6 +12,7 @@ import { TechnologyCarousel } from "@/components/technology-carousel";
 import Footer from "@/components/footer";
 import ProjectsCard from "@/components/projects";
 import { useEffect } from "react";
+import { ExperimentLab } from "@/components/experiment-lab";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -136,6 +137,32 @@ export default function Home() {
       },
     });
 
+    gsap.from(".lab h2", {
+      y: 50,
+      opacity: 0,
+      duration: 1,
+      ease: "power3.out",
+      scrollTrigger: {
+        trigger: ".lab",
+        start: "top 80%",
+        toggleActions: "play none none reverse",
+      },
+    });
+
+    gsap.from(".lab article", {
+      y: 50,
+      opacity: 0,
+      duration: 1,
+      ease: "power3.out",
+      stagger: 0.15,
+      delay: 0.2,
+      scrollTrigger: {
+        trigger: ".lab",
+        start: "top 80%",
+        toggleActions: "play none none reverse",
+      },
+    });
+
     gsap.from(".projects h2", {
       y: 50,
       opacity: 0,
@@ -241,6 +268,7 @@ export default function Home() {
             em que estou envolvido.
           </p>
         </div>
+        <ExperimentLab />
         <div className="technologies space-y-6">
           <h2 className="text-4xl font-bold" id="technologies">
             Minhas técnologias
