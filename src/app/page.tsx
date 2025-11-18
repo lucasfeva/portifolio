@@ -161,10 +161,11 @@ export default function Home() {
       },
     });
   });
-
   return (
     <div className="scroll-smooth">
       <Header />
+      {/* Espaçamento para compensar o header fixo */}
+      <div className="h-20"></div>
       <div className="lg:max-w-[1150px] md:max-w-[600px] mx-auto space-y-24 lg:p-0 px-6 mb-16">
         <div className="py-24">
           <Waves
